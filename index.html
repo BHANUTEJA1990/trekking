@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+    <link rel="icon" href="img/date.png">
+    <link rel="app.js" href="js/app.js">
+</head>
+
+<body bgcolor="black" style="color:white;">
+    <center>
+        <h1>Trip time📅</h1>
+        <P>Dont miss any of your importent things.stay updated</P>
+
+    </center>
+    <hr>
+
+    <center>
+        <p>
+        <div class="main">
+            <div class="overlay">
+                <div class="title">NEW Trip plan📅, 12-11-2025</div>
+                <div class="title" id="enddate ">Happy Trekking <br>
+                    <div class="title" id="demo">
+                        <p>
+                        <p id="demo"></p>
+                        </p>
+                    </div>
+                    </p>
+    </center>
+    </center>
+    </center>
+
+    <hr>
+    <center>
+        <h1>Contact</h1>
+        <p>+91 9030500532|vishwateja2012@gmail.com</p>
+
+    </center>
+    <center>
+        <script>
+            // Set the date we're counting down to
+            var countDownDate = new Date("nov 12, 2025 04:00:01").getTime();
+
+            // Update  <the count down every 1 second
+            var x = setInterval(function () {
+
+                // Get today's date and time
+                var now = new Date().getTime();
+
+                // Find the distance between now and the count down date
+                var distance = countDownDate - now;
+
+                // Time calculations for days, hours, minutes and seconds
+                var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                // Display the result in the element with id="demo"
+                document.getElementById("demo").innerHTML = days + "days " + hours + "hours "
+                    + minutes + "minutes " + seconds + "seconds ";
+
+                // If the count down is finished, write some text
+                if (distance < 0) {
+                    clearInterval(x);
+                    document.getElementById("demo").innerHTML = "https://www.instagram.com/bhanuteja_2020/?hl=en";
+
+                }
+            }, 100);    
+        </script>
+    </center>
+
+</body>
+
+</html>
